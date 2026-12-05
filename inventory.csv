@@ -1,0 +1,7 @@
+server_name,os,environment,last_patched,patch_group
+lab-app-01,Windows Server 2019,Prod,2026-10-14,A
+lab-app-02,Windows Server 2019,Prod,2026-10-14,A
+lab-db-01,Windows Server 2022,Prod,2026-09-02,B
+lab-file-01,Windows Server 2016,Prod,2026-08-20,B
+lab-web-01,Windows Server 2022,Test,2026-11-18,C
+lab-web-02,Windows Server 2022,Test,2026-11-18,C

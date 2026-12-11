@@ -1,4 +1,4 @@
-# patch-window-planner
+# Patch Window Planner
 A small learning project: plan server patch windows from an inventory list. All data here is fake.
 
 ## Notes

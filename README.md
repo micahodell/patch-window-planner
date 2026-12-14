@@ -36,13 +36,9 @@ From the project folder:
 Right now it reads the inventory and prints each server's name and last
 patch date. Next up: flagging overdue servers.
 
-### Dec 13, 2026: planning
+### Dec 13, 2026: planning/beginning the project
 
 ![Planning notes: my first pass, then Claude's corrections](planning_notes_patchingplanner.png)
-
-### Dec 13, 2026: reading the inventory
-
-![First part of the script, reading inventory.csv](reading-inventory.png)
 
 - Import Python's CSV tools
 - Open `inventory.csv` and call it `inventoryFile`, so it closes on its own

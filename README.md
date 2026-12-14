@@ -30,3 +30,12 @@ patch date. Next up: flagging overdue servers.
 From the project folder:
 
     python read_inventory.py
+
+## Status and build timeline
+
+Right now it reads the inventory and prints each server's name and last
+patch date. Next up: flagging overdue servers.
+
+### Dec 13, 2026: planning
+
+![Planning notes: my first pass, then Claude's corrections](planning-notes.png)

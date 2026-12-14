@@ -38,4 +38,4 @@ patch date. Next up: flagging overdue servers.
 
 ### Dec 13, 2026: planning
 
-![Planning notes: my first pass, then Claude's corrections](planning-notes.png)
+![Planning notes: my first pass, then Claude's corrections](planning_notes_patchingplanner.png)
